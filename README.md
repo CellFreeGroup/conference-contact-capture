@@ -23,6 +23,10 @@ You can edit the settings table at the top of the file before sending it: theme,
 - Export to Markdown (default), CSV or JSON, per conference. Photos are not exported.
 - When you are sure you have exported everything, delete one conference's data in one step, with warnings if anything wasn't exported.
 
+## What it looks like
+
+[`docs/conference-app-screenshots.pdf`](docs/conference-app-screenshots.pdf) has three iPhone screenshots of the version built inside the Claude app: the contact list, a contact with both sides of a business card attached, and the notes and transcript box. Phone numbers and some other details are covered. The notes box is labelled with the notetaker the author happens to use. Yours will say whatever you choose.
+
 ## Two ways it can be built
 
 - **Target A: a page inside Claude.** Uses the platform's own model calls, private storage, file storage and downloads. Nothing to host, no API key.
